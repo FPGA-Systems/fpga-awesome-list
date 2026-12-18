@@ -103,6 +103,7 @@
 # Githubs -- Гитабы
 * [basic_verilog](https://github.com/pConst/basic_verilog) - Must-have Verilog SystemVerilog modules
 * [From Blinker to RISC-V](https://github.com/BrunoLevy/learn-fpga/tree/master/FemtoRV/TUTORIALS/FROM_BLINKER_TO_RISCV#readme)
+* [SILICONPILOT](https://github.com/nazeeh111/SILICONPILOT) - Compile small neural classifiers into fixed-point Verilog and inspect recorded FPGA synthesis results
 
 # Производители FPGA -- FPGA Vendors
 * [AMD/Xilinx](https://www.xilinx.com/)
