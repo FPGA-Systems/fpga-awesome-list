@@ -14,7 +14,8 @@
 * [Инструменты -- Tools](#Инструменты----Tools)
 * [Отладочные платы -- Boards-and-kits](#Отладочные-платы----Boards-and-kits)
 * [Githubs -- Гитхабы](#Githubs----Гитабы)
-* [Производители FPGA -- FPGA Vendors](#Производители-FPGA----FPGA-Vendors)
+* [Производители FPGA -- FPGA Vendors](#Производители-FPGA-
+* -FPGA-Vendors)
 * [Производители eFPGA -- eFPGA Vendors](#Производители-eFPGA----eFPGA-Vendors)
 
 ***
